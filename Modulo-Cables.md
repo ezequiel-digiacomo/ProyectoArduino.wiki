@@ -1,7 +1,7 @@
 # ✂️ Módulo Cables
 
 En este módulo aparecen varios cables de colores. Tu tarea es **cortar** los cables correctos . ¡Un error y la bomba explota! 💥 Suerte Jugador!
-Orden en que se encuentran los cables actualmente: 🔴 Naranja ⚫ Verde 🟤 Marron 🔵 Azul
+Orden en que se encuentran los cables actualmente: 🟠 Naranja 🟢 Verde 🟤 Marron 🔵 Azul
 
 ## 📋 Secuencias de Corte
 

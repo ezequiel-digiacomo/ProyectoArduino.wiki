@@ -12,7 +12,7 @@ Tu misión: **no olvidarte** los colores, simple. Suerte Jugador!
 > Si presiona una secuencia distinta, perdes una vida ❤️.
 ---
 
-## Reglas
+## Flujo de juego
 
 1. El sistema parpadea los LEDs de los botones en un orden aleatorio.
 2. Cada color corresponde a un pulsador, con el siguiente orden de derecha a izquierda:

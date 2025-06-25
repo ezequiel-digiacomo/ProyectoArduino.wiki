@@ -1,7 +1,7 @@
 # ✂️ Módulo Cables
 
 En este módulo aparecen varios cables de colores. Tu tarea es **cortar** los cables correctos . ¡Un error y la bomba explota! 💥 Suerte Jugador!
-Orden en que se encuentran los cables actualmente: 🔴 Rojo  ⚫ Negro  ⚪ Blanco  🔵 Azul
+Orden en que se encuentran los cables actualmente: 🔴 Naranja ⚫ Verde 🟤 Marron 🔵 Azul
 
 ## 📋 Secuencias de Corte
 
@@ -9,10 +9,10 @@ Orden en que se encuentran los cables actualmente: 🔴 Rojo  ⚫ Negro  ⚪ Bla
 
 | Código | Secuencia (de izquierda → derecha)|
 |--------|-----------------------------------|
-|   0    | 🔴 Rojo → ⚫ Negro |
-|   1    | ⚫ Negro → 🔵 Azul |
-|   2    | 🔵 Azul → 🔴 Rojo  |
-|   3    | ⚪ Blanco → 🔴 Rojo|
+|   0    | 🟠 Naranja → 🟢 Verde |
+|   1    | 🟢 Verde → 🔵 Azul |
+|   2    | 🔵 Azul → 🟠 Naranja |
+|   3    | 🟤 Marron → 🟠 Naranja |
 
 ---
 
@@ -20,10 +20,10 @@ Orden en que se encuentran los cables actualmente: 🔴 Rojo  ⚫ Negro  ⚪ Bla
 
 | Código | Secuencia (de izquierda → derecha)|
 |--------|-----------------------------------|
-|   0    | 🔴 Rojo → ⚫ Negro → ⚪ Blanco |
-|   1    | ⚫ Negro → 🔵 Azul → 🔴 Rojo   |
-|   2    | 🔵 Azul → 🔴 Rojo → ⚪ Blanco  |
-|   3    | ⚪ Blanco → 🔴 Rojo → ⚫ Negro |
+|   0    | 🟠 Naranja → 🟢 Verde → 🟤 Marron |
+|   1    | 🟢 Verde → 🔵 Azul → 🟠 Naranja|
+|   2    | 🔵 Azul → 🟠 Naranja → 🟤 Marron |
+|   3    | 🟤 Marron → 🟠 Naranja → 🟢 Verde |
 
 ---
 
@@ -31,10 +31,10 @@ Orden en que se encuentran los cables actualmente: 🔴 Rojo  ⚫ Negro  ⚪ Bla
 
 | Código | Secuencia (de izquierda → derecha)  |
 |--------|-------------------------------------|
-|   0    | 🔴 Rojo → ⚫ Negro → ⚪ Blanco → 🔵 Azul|
-|   1    | ⚫ Negro → 🔵 Azul → 🔴 Rojo → ⚪ Blanco|
-|   2    | 🔵 Azul → 🔴 Rojo → ⚪ Blanco → ⚫ Negro|
-|   3    | ⚪ Blanco → 🔴 Rojo → ⚫ Negro → 🔵 Azul|
+|   0    | 🟠 Naranja → 🟢 Verde → 🟤 Marron → 🔵 Azul|
+|   1    | 🟢 Verde → 🔵 Azul → 🟠 Naranja → 🟤 Marron |
+|   2    | 🔵 Azul → 🟠 Naranja → 🟤 Marron → 🟢 Verde |
+|   3    | 🟤 Marron → 🟠 Naranja → 🟢 Verde → 🔵 Azul|
 
 ---
 

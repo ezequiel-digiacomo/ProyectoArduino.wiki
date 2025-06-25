@@ -1,7 +1,7 @@
 # Módulo RGB
 
 El LED RGB parpadea alternando entre Rojo, Verde, Azul y Amarillo.  
-Tu misión: **mantener pulsado** el botón Principal hasta que el color coincida con la siguiente información.
+Tu misión: **mantener pulsado** el botón Principal hasta que el color coincida con la siguiente información. Suerte Jugador! 
 
 | Código     | Dificultad | Color objetivo | Descripción                         |
 |------------|------------|----------------|-------------------------------------|
